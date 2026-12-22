@@ -203,23 +203,11 @@
     <nav class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-beige shadow-[0_-4px_20px_rgba(35,70,106,0.08)] z-40 px-2 pt-1.5 pb-[calc(0.5rem+env(safe-area-inset-bottom,0px))] flex justify-around items-center" id="mobile-nav"></nav>
 
     <script>
-        const STORAGE_KEY = 'smart_shift_scheduler_v1';
+        const STORAGE_KEY = 'kalashift_v2';
 
         const DEFAULT_SHIFTS = [
-            { id: 'P', code: 'Pagi', name: 'Pagi', start: '07:00', end: '15:00', color: '#DCEBFA', textColor: '#1E3A5F', minStaff: 2, isOff: false },
-            { id: 'S', code: 'Siang', name: 'Siang', start: '14:00', end: '22:00', color: '#FCE8B2', textColor: '#6A4C00', minStaff: 2, isOff: false },
-            { id: 'M', code: 'Middle', name: 'Middle', start: '10:00', end: '18:00', color: '#E8DDF8', textColor: '#4A2C7A', minStaff: 1, isOff: false },
-            { id: 'L', code: 'Libur', name: 'Libur', start: '-', end: '-', color: '#F7DCDD', textColor: '#7A2326', minStaff: 0, isOff: true }
-        ];
 
         const DEFAULT_EMPLOYEES = [
-            { id: 'emp-1', name: 'Budi Santoso', role: 'Supervisor' },
-            { id: 'emp-2', name: 'Siti Aminah', role: 'Barista / Kasir' },
-            { id: 'emp-3', name: 'Rizky Pratama', role: 'Barista' },
-            { id: 'emp-4', name: 'Dewi Lestari', role: 'Kasir' },
-            { id: 'emp-5', name: 'Andi Wijaya', role: 'Staff Operasional' },
-            { id: 'emp-6', name: 'Nadia Putri', role: 'Staff Operasional' }
-        ];
 
         const DAYS_ID = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
         const MONTHS_ID = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
